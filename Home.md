@@ -33,3 +33,7 @@ Refer - https://github.com/ravihackworks/Kubernetes-Certified-Administrator for 
 
 ## CKA 2022 Exam Tips 
    Refer - https://docs.linuxfoundation.org/tc-docs/certification/tips-cka-and-ckad
+
+## Support / Additional queries
+
+Email - ravi.hackworks@gmail.com
