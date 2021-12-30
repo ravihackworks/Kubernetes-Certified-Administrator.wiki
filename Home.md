@@ -8,6 +8,7 @@
 </p>
 
 I am a person who uses Kubernetes in my day to day work, so the topics in the syllabus were familiar to me. On top of that I did some practice tests and online courses. Preparing for the exam made so many of my day to day work related tasks much easier, and my level of expertise on K8s increased considerably.
+
 So, I have prepared the online resources that will 100% help you in preparation to take the Certified Kubernetes Administrator (CKA) certification exam. These resources are collected based on the exam experience. It doesn't give you the guarantee that these questions would be in your exam as well. But it definitely help you in building context and the background.
 
 ## CKA 2022 Exam Curriculum
