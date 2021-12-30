@@ -7,7 +7,8 @@
   <img width="450" src="https://github.com/ravihackworks/Kubernetes-Certified-Administrator/blob/main/CKA.jpeg">
 </p>
 
-I have prepared the online resources that will 100% help you in preparation to take the Certified Kubernetes Administrator (CKA) certification exam. These resources are collected based on the exam experience. It doesn't give you the guarantee that these questions would be in your exam as well. But it definitely help you in building context and the background.
+I am a person who uses Kubernetes in my day to day work, so the topics in the syllabus were familiar to me. On top of that I did some practice tests and online courses. Preparing for the exam made so many of my day to day work related tasks much easier, and my level of expertise on K8s increased considerably.
+So, I have prepared the online resources that will 100% help you in preparation to take the Certified Kubernetes Administrator (CKA) certification exam. These resources are collected based on the exam experience. It doesn't give you the guarantee that these questions would be in your exam as well. But it definitely help you in building context and the background.
 
 ## CKA 2022 Exam Curriculum
 
@@ -25,3 +26,9 @@ So, it is strongly recommended that you must review and understand the exam obje
 * [CNCF Exam Curriculum repository ](https://github.com/cncf/curriculum)
 
 Refer - https://github.com/ravihackworks/Kubernetes-Certified-Administrator for more details.
+
+## CKA 2022 Exam Candidate Handbook
+   Refer - https://docs.linuxfoundation.org/tc-docs/certification/lf-candidate-handbook
+
+## CKA 2022 Exam Tips 
+   Refer - https://docs.linuxfoundation.org/tc-docs/certification/tips-cka-and-ckad
