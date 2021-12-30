@@ -26,7 +26,8 @@ The Certification focuses on the skills required to be a successful Kubernetes A
 So, it is strongly recommended that you must review and understand the exam objectives.
 * [CNCF Exam Curriculum repository ](https://github.com/cncf/curriculum)
 
-Refer - https://github.com/ravihackworks/Kubernetes-Certified-Administrator for more details.
+# CKA 2022 - Real Exam Experience 
+   Refer - https://github.com/ravihackworks/Kubernetes-Certified-Administrator for more details.
 
 ## CKA 2022 Exam Candidate Handbook
    Refer - https://docs.linuxfoundation.org/tc-docs/certification/lf-candidate-handbook
